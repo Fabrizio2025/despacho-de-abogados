@@ -118,7 +118,7 @@ public class Principal extends javax.swing.JFrame {
         
         GestionarClientes pantalla = new GestionarClientes();
         pantalla.setVisible(true);
-        pantalla.setLocationRelativeTo(null);
+        pantalla.setLocationRelativeTo( null);
         
     }//GEN-LAST:event_jButton3ActionPerformed
 

@@ -1,4 +1,4 @@
-  package com.mycompany.despachodeabogados;
+package com.mycompany.despachodeabogados;
 
 import com.mycompany.despachodeabogados.igu.Principal;
 
@@ -12,3 +12,4 @@ public class DespachoDeAbogados {
         
     }
 }
+ 

@@ -1,3 +1,12 @@
 C:\Users\Usuario\Documents\NetBeansProjects\DespachoDeAbogados\src\main\java\com\mycompany\despachodeabogados\DespachoDeAbogados.java
 C:\Users\Usuario\Documents\NetBeansProjects\DespachoDeAbogados\src\main\java\com\mycompany\despachodeabogados\igu\GestionarClientes.java
 C:\Users\Usuario\Documents\NetBeansProjects\DespachoDeAbogados\src\main\java\com\mycompany\despachodeabogados\igu\Principal.java
+C:\Users\Usuario\Documents\NetBeansProjects\DespachoDeAbogados\src\main\java\com\mycompany\despachodeabogados\logica\Abogado.java
+C:\Users\Usuario\Documents\NetBeansProjects\DespachoDeAbogados\src\main\java\com\mycompany\despachodeabogados\logica\Cliente.java
+C:\Users\Usuario\Documents\NetBeansProjects\DespachoDeAbogados\src\main\java\com\mycompany\despachodeabogados\logica\Controlador.java
+C:\Users\Usuario\Documents\NetBeansProjects\DespachoDeAbogados\src\main\java\com\mycompany\despachodeabogados\persistencia\AbogadoJpaController.java
+C:\Users\Usuario\Documents\NetBeansProjects\DespachoDeAbogados\src\main\java\com\mycompany\despachodeabogados\persistencia\ClienteJpaController.java
+C:\Users\Usuario\Documents\NetBeansProjects\DespachoDeAbogados\src\main\java\com\mycompany\despachodeabogados\persistencia\ControladorPersistencia.java
+C:\Users\Usuario\Documents\NetBeansProjects\DespachoDeAbogados\src\main\java\com\mycompany\despachodeabogados\persistencia\exceptions\IllegalOrphanException.java
+C:\Users\Usuario\Documents\NetBeansProjects\DespachoDeAbogados\src\main\java\com\mycompany\despachodeabogados\persistencia\exceptions\NonexistentEntityException.java
+C:\Users\Usuario\Documents\NetBeansProjects\DespachoDeAbogados\src\main\java\com\mycompany\despachodeabogados\persistencia\exceptions\PreexistingEntityException.java
